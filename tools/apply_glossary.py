@@ -165,6 +165,10 @@ def side_fix(src, k, hits):
 def main():
     sys.stdout.reconfigure(encoding='utf-8')
     tr = check_tr.load(sys.argv[1] if len(sys.argv) > 1 and not sys.argv[1].startswith('--') else os.path.join(ROOT, 'my files', '번역'))
+    # 12-19: data/ko/kotor_*.tsv(5차 Claude 번역 «빠진 줄») — 받은 번역에 없는 ID 만 보탠다(빠져서 265줄이 영어로 나왔음)
+    for k, v in check_tr.load(os.path.join(ROOT, 'data', 'ko')).items():
+        if v[0].startswith('kotor_') and len(v[2]) > 3 and v[2][3].strip() and (k not in tr or not tr[k][2][3:4] or not tr[k][2][3].strip()):
+            tr[k] = v
     g = load_glossary()
     # 말투 손질(data/tone_fix.tsv, 사람이 쓴 줄) — 용어집 다음에 ID 로 덮어쓴다
     tone = {}

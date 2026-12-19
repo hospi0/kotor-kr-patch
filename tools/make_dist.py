@@ -29,7 +29,7 @@ README = """1개의 트랙으로 이루어진 {name} 의 트랙 1번에 패치�
 입니다
 
 
-스타워즈 구공화국의 기사들 (Star Wars: Knights of the Old Republic, Xbox USA Rev 1판) 한글 패치 {ver}
+스타워즈 구공화국의 기사단 (Star Wars: Knights of the Old Republic, Xbox USA Rev 1판) 한글 패치 {ver}
 ============================================================
 
 [ 적용 방법 ]

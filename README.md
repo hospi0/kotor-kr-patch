@@ -1,4 +1,4 @@
-# 스타워즈 구공화국의 기사들 (KOTOR, Xbox USA Rev 1판) 한글 패치
+# 스타워즈 구공화국의 기사단 (KOTOR, Xbox USA Rev 1판) 한글 패치
 
 Star Wars: Knights of the Old Republic(Xbox)의 한글 패치입니다. 배포 묶음(xdelta)은 릴리즈에 있습니다.
 

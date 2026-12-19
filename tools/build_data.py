@@ -13,7 +13,8 @@ GUI_FONT_TO_BODY = True
 MENU_FONT = 'fnt_console'      # 12-19 6차: 메뉴 글꼴 이름 → fnt_console 자리에 16px 메뉴용 한글 글꼴(본문 19px 은 작은 칸에서 안 그려짐·겹침)     # 12-19 4차: gui 의 글꼴 이름 dialogfont16x16 → fnt_d16x16 (dialogfont 객체만 한글 텍스처를 못 그림)
 SINGLE_FONT = True             # 12-19 10차: 5차(글꼴 하나로 전부 = 다 나옴)로 되돌림 — gui 의 dialogfont16x16·fnt_console 전부 → fnt_d16x16, 그 자리에 16px 메뉴 치수 한글 글꼴
 #   (6~9차: 한글 큰 글꼴이 둘이면 fnt_d16x16 텍스처 객체 폭이 111 로 들어가 폭 1px = 줄무늬, 스테이트 t8·t9 같은 값)
-GUI_PAD = 12288                # 캐시 gui.bif 와 크기가 달라야 새로 복사됨(9차 4096, 10·11차 8192, 12차~ 12288)
+MINI_HIDE_FONTS = True         # 12-19 18차: miniglobaldx 엔 한글 글꼴 안 넣고 원래 글꼴 항목을 숨김(상주 메모리 1.24MB 줄임)
+GUI_PAD = 12288               # 캐시 gui.bif 와 크기가 달라야 새로 복사됨(9차 4096, 10·11차 8192, 12차~ 12288)
 GUI_STRREF = {}
 DISC = os.path.join(ROOT, 'work', 'disc'); OUT = os.path.join(ROOT, 'work', 'build')
 
@@ -176,8 +177,29 @@ def main():
         assert hit == 1; open(os.path.join(OUT, 'chitin.key'), 'wb').write(k); print('chitin.key gui.bif 크기', len(g))
     if DIALOG_AS_BODY and not SINGLE_FONT:  # 12-19 3차: 메뉴 글꼴(dialogfont) 자리에 본문 한글 글꼴을 그대로(dialogfont 만 줄무늬·막대로 깨짐)
         repl['dialogfont16x16.txb'] = repl['fnt_d16x16.txb']
-    for r in ('miniglobaldx.rim', 'subglobaldx.rim'):
-        rim_replace(r, repl)
+    if MINI_HIDE_FONTS:
+        rim_replace('subglobaldx.rim', repl)
+        rim_hide('miniglobaldx.rim', [k.rsplit('.', 1)[0] for k in repl])
+    else:
+        for r in ('miniglobaldx.rim', 'subglobaldx.rim'):
+            rim_replace(r, repl)
+
+
+def rim_hide(name, names):
+    """12-19 18차: 원본 rim 바이트 그대로, 글꼴 항목 이름만 바꿔 숨김 → 늘 올라와 있는 subglobaldx 의 한글 글꼴을 씀
+    (miniglobaldx 에도 1.1MB 글꼴을 넣으면 상주 메모리가 늘어 Endar Spire→타리스 로딩에서 globaldx 램 사본이 덮여 크래시, 스냅샷 id=17)"""
+    d = bytearray(open(os.path.join(DISC, 'rimsxbox', name), 'rb').read()); assert d[:8] == b'RIM V1.0'
+    n, ok = struct.unpack_from('<II', d, 12); hit = 0
+    for i in range(n):
+        nm = d[ok + 32 * i:ok + 32 * i + 16].rstrip(b'\0').decode('latin1').lower()
+        t = struct.unpack_from('<I', d, ok + 32 * i + 16)[0]
+        if nm in names and aurora.tname(t) == 'txb':
+            new = ('krhide%02d' % hit).encode(); d[ok + 32 * i:ok + 32 * i + 16] = new + b'\0' * (16 - len(new)); hit += 1
+    assert hit == len(names), (name, hit, names)
+    open(os.path.join(OUT, name), 'wb').write(d)
+    r = aurora.Rim(os.path.join(OUT, name))
+    assert not any((x, 3006) in r.res for x in names)
+    print(name, '글꼴 숨김', hit, '·', len(d), 'B(원본 크기)')
 
 
 if __name__ == '__main__':

@@ -8563,14 +8563,14 @@ T10274	방금 카스가 휴대용 통신기로 우리에게 연락했어. 공화
 T10275	그가 상황이 나쁘다고 하면 정말 나쁜 거야. 함교로 가서 바스틸라를 지켜야 해!
 T10276	이제 문이 열렸으니 다시 네가 앞장서는 게 좋겠어.
 T10277	썸스틱이나 트리거로 문을 조준해. 조준 원이 문에 맞춰지면 화면 왼쪽 아래 행동 메뉴의 아이콘이 바뀌는 게 보일 거야.
-T10279	D패드로 행동을 돌려 가며 보안이 강조될 때까지 넘긴 다음 <abutton>을 눌러. 보안 아이콘은 보안 기술을 가진 캐릭터를 조종할 때만 나타난다는 걸 기억해.
+T10279	D패드로 행동을 돌려 가며 보안이 강조될 때까지 넘긴 다음 <abutton>를 눌러. 보안 아이콘은 보안 기술을 가진 캐릭터를 조종할 때만 나타난다는 걸 기억해.
 T10280	저 문은 잠겨 있어. 열 코드는 없지만, 나를 파티 리더로 전환하면 내 보안 기술로 접근 패널에 침투해서 문을 열 수 있어.
 T10281	저 문은 잠겨 있고 나는 열 코드가 없어. 지나가려면 네 보안 기술을 써야 해.
 T10282	메드팩 같은 아이템이나 특기, 기술, 포스 능력을 쓰려면 행동 메뉴 사용법을 알아야 해.
 T10288	[START] 버튼을 누르면 게임의 일시 정지가 해제되고 메인 화면으로 돌아갑니다. 아이템은 소지품에서 선택한 순서대로 작동합니다.
 T10289	시스와의 전투가 이번이 마지막이 아닐 것 같은 느낌이 들어. 상처를 치료할 메드팩이 있어서 다행이야. 다음 전투 전에 지금 하나 쓰는 것도 좋은 생각이야.
 T10291	넌 항상 파티 리더를 조종하게 돼. <blbutton>을 눌러 파티 리더를 바꿀 수 있어.
-T10292	지금 <blbutton>을 눌러 나를 파티 리더로 바꾸고, 나를 써서 문을 열어. 문을 조준한 다음 <abutton>을 누르기만 하면 돼.
+T10292	지금 <blbutton>을 눌러 나를 파티 리더로 바꾸고, 나를 써서 문을 열어. 문을 조준한 다음 <abutton>를 누르기만 하면 돼.
 T10293	좋아, 이동하자.
 T10294	공격 때문에 이 방은 봉쇄 상태야. 하지만 걱정 마, 내가 해제 코드를 갖고 있어. 나를 이용해서 문을 열어야 해.
 T10295	[START] 버튼을 누르면 일지, 지도, 그 밖의 중요한 메뉴를 볼 수 있어.
@@ -8578,11 +8578,11 @@ T10296	그런 다음 왼쪽 트리거를 당겨 화면 위 탭에 있는 메뉴�
 T10300	가기 전에 일지를 확인해 봐. 시스가 무엇을 들이대든 대비해 둬야 해.
 T10301	장비 화면에서 소지품에 있는 방어구와 무기를 장착해. 컨트롤러의 [START] 버튼을 누르면 들어갈 수 있어.
 T10302	D패드로 소지품 슬롯을 돌려 가며 골라. 오른쪽 메뉴에 각 슬롯에 장착할 수 있는 아이템이 나와.
-T10303	<abutton>을 눌러 소지품 슬롯을 고른 다음, 쓸 수 있는 아이템을 넘겨 보다가 <abutton>을 눌러 장착해.
+T10303	<abutton>를 눌러 소지품 슬롯을 고른 다음, 쓸 수 있는 아이템을 넘겨 보다가 <abutton>를 눌러 장착해.
 T10305	어서, 서둘러야 해! 시스가 바스틸라를 붙잡으려고 이미 승선하고 있을지도 몰라.
 T10306	장비를 착용해, 여기서 나가야 하니까.
-T10309	오른쪽 썸스틱으로 카메라를, 왼쪽 썸스틱으로 움직여서 개인 사물함 쪽으로 가. 사물함을 조준한 채로 <abutton>을 누르면 열려.
-T10310	아니면 사물함이 강조될 때까지 왼쪽과 오른쪽 트리거로 대상을 돌려 가며 고른 다음 <abutton>을 눌러 열어도 돼.
+T10309	오른쪽 썸스틱으로 카메라를, 왼쪽 썸스틱으로 움직여서 개인 사물함 쪽으로 가. 사물함을 조준한 채로 <abutton>를 누르면 열려.
+T10310	아니면 사물함이 강조될 때까지 왼쪽과 오른쪽 트리거로 대상을 돌려 가며 고른 다음 <abutton>를 눌러 열어도 돼.
 T10312	D패드로 열린 용기의 내용물을 넘겨 볼 수 있습니다. "A"를 누르면 내용물을 가져갑니다. 안에 있는 모든 것이 자동으로 소지품으로 옮겨집니다.
 T10313	시스 전투 함대의 매복 공격을 받았어! 엔다 스파이어가 공격받고 있어! 서둘러, 시간이 없어!
 T10314	침대에서 떨어져서 머리라도 부딪혔어? 엔다 스파이어는 우리가 배속된 함선이야, 바로 이 배라고! 내가 누군지도 모르는 거 아냐?
@@ -8597,10 +8597,10 @@ T10323	네가 군인이 아니라 정찰병인 건 알지만, 바스틸라는 �
 T10324	우린 군인이고 전투 훈련을 받았어. 바스틸라는 이번 공격 동안 우리 같은 사람들이 곁에 있어야 해!
 T10325	멍청한 짓 하지 마! 혼자서는 시스를 상대할 가망이 없어. 살아서 빠져나가려면 뭉쳐야 해.
 T10326	그러니 서둘러 장비를 챙겨. 여기서 나가려면 무장부터 해야지.
-T10327	엔다 스파이어? [<abutton>을 눌러 강조된 대답을 선택하세요.]
-T10328	넌 누구야? [<abutton>을 눌러 강조된 대답을 선택하세요.]
-T10329	됐어, 난 내 목숨부터 챙길래! [<abutton>을 눌러 강조된 대답을 선택하세요.]
-T10330	바스틸라가 누군데? [<abutton>을 눌러 강조된 대답을 선택하세요.]
+T10327	엔다 스파이어? [<abutton>를 눌러 강조된 대답을 선택하세요.]
+T10328	넌 누구야? [<abutton>를 눌러 강조된 대답을 선택하세요.]
+T10329	됐어, 난 내 목숨부터 챙길래! [<abutton>를 눌러 강조된 대답을 선택하세요.]
+T10330	바스틸라가 누군데? [<abutton>를 눌러 강조된 대답을 선택하세요.]
 T10331	맹세든 뭐든, 난 탈출 포드로 갈래!
 T10332	좋아, 바스틸라를 도우러 가자!
 T10356	트래스크
@@ -29213,14 +29213,14 @@ T39450	바스틸라와 함께 있던 제다이 중 하나였어. 젠장, 그녀�
 T39454	[레벨 업에 필요한 경험치가 충분합니다. 문을 통과하기 전에 레벨 업을 해야 합니다.]
 T39455	[START]를 눌러 메뉴를 열고, 트리거로 화면을 넘겨 캐릭터 기록 페이지에 도달하세요. 그런 다음 화면의 지시를 따르세요.
 T39456	레벨 업은 어떻게 하죠?
-T39458	적을 공격하면 전투 모드에 들어갑니다. 카메라가 대상에 고정됩니다. 전투 모드를 해제하고 카메라 고정을 풀려면 <bbutton>을 누르세요.
+T39458	적을 공격하면 전투 모드에 들어갑니다. 카메라가 대상에 고정됩니다. 전투 모드를 해제하고 카메라 고정을 풀려면 <bbutton>를 누르세요.
 T39459	액션 메뉴로 전투 중에 특수 특기나 아이템을 사용할 수도 있습니다.
 T39460	화면 왼쪽 아래에 아이콘 목록이 보입니다. 이것이 액션 메뉴입니다. 언제든 방향 패드로 이 아이콘들을 좌우로 넘길 수 있습니다.
-T39461	액션 메뉴의 아이콘은 조준 원이 문, 컨테이너, 우호적 생물, 적 중 무엇에 있는지에 따라 바뀝니다. 강조된 아이콘을 발동하려면 <abutton>을 누르세요.
-T39462	전투 모드에서 맨 왼쪽 아이콘은 기본 공격입니다. 두 번째 아이콘은 사용할 수 있는 특기를 보여 줍니다. 방향 패드로 이 아이콘을 선택한 뒤 <abutton>을 눌러 특기를 사용하세요.
+T39461	액션 메뉴의 아이콘은 조준 원이 문, 컨테이너, 우호적 생물, 적 중 무엇에 있는지에 따라 바뀝니다. 강조된 아이콘을 발동하려면 <abutton>를 누르세요.
+T39462	전투 모드에서 맨 왼쪽 아이콘은 기본 공격입니다. 두 번째 아이콘은 사용할 수 있는 특기를 보여 줍니다. 방향 패드로 이 아이콘을 선택한 뒤 <abutton>를 눌러 특기를 사용하세요.
 T39463	네 번째 아이콘은 수류탄 같은 공격 아이템용이고, 맨 오른쪽 아이콘은 메드팩 같은 방어 아이템을, 다섯 번째는 "치유" 같은 방어형 포스 능력을 보여 줍니다.
 T39464	세 번째 아이콘은 질식이나 번개 같은 공격형 포스 능력을 보여 줍니다.
-T39465	방향 패드로 액션 메뉴의 아이콘을 좌우로 넘기다가 사용하려는 행동, 아이템 또는 특기가 강조되면 <abutton>을 누르세요.
+T39465	방향 패드로 액션 메뉴의 아이콘을 좌우로 넘기다가 사용하려는 행동, 아이템 또는 특기가 강조되면 <abutton>를 누르세요.
 T39466	액션 메뉴에 대해 더 알려 줘.
 T39468	전투 특기는 어떻게 써?
 T39469	액션 메뉴의 나머지에 대해 알려 줘.
@@ -29229,14 +29229,14 @@ T39472	전투 재개
 T39473	전투를 하려면 무기를 장착해야 합니다!
 T39474	장비 화면에서 인벤토리의 방어구와 무기를 장착하세요. 컨트롤러의 [START] 버튼을 눌러 접근할 수 있습니다.
 T39475	방향 패드로 인벤토리 슬롯을 넘기세요. 오른쪽 메뉴에는 각 슬롯에 장착할 수 있는 아이템이 표시됩니다.
-T39476	오른쪽 아래의 인벤토리 슬롯을 강조하세요. 이것이 무기 슬롯입니다. 그런 다음 <abutton>을 눌러 무기를 장착하세요.
+T39476	오른쪽 아래의 인벤토리 슬롯을 강조하세요. 이것이 무기 슬롯입니다. 그런 다음 <abutton>를 눌러 무기를 장착하세요.
 T39477	무기는 어떻게 장착하죠?
 T39480	버튼을 계속 연타한다고 공격이 빨라지지 않고 전투에 도움이 되지도 않습니다! 전투는 실시간 턴 방식입니다.
 T39481	각 캐릭터는 3초 라운드마다 한 가지 행동만 할 수 있습니다. 새 라운드가 시작되면 캐릭터는 마지막으로 선택한 명령을 수행합니다.
 T39482	전투는 일시정지·재생 방식입니다. 언제든 <whbutton>을 눌러 게임을 일시정지하고 캐릭터에게 명령을 내릴 수 있습니다.
 T39483	일시정지 중에는 트리거로 대상을 선택하고, 방향 패드로 액션 메뉴의 아이콘을 선택하며, <blbutton>으로 캐릭터를 전환할 수 있습니다.
 T39484	일시정지 중 파티에 내린 모든 명령은 <whbutton>을 눌러 일시정지를 해제할 때 실행됩니다.
-T39487	전투 중 맨 왼쪽 아이콘은 기본 공격입니다. 두 번째 아이콘은 사용할 수 있는 특기를 보여 줍니다. 방향 패드로 이 아이콘을 선택한 뒤 <abutton>을 눌러 특기를 사용하세요.
+T39487	전투 중 맨 왼쪽 아이콘은 기본 공격입니다. 두 번째 아이콘은 사용할 수 있는 특기를 보여 줍니다. 방향 패드로 이 아이콘을 선택한 뒤 <abutton>를 눌러 특기를 사용하세요.
 T39489	세 번째 아이콘은 질식이나 번개 같은 공격형 포스 능력을 보여 줍니다.
 T39491	전투 시스템을 더 자세히 설명해 줘.
 T39492	전투가 너무 정신없으면 어떡해?
@@ -29246,7 +29246,7 @@ T39503	시스는 바스틸라를 산 채로 원해. 하지만 그녀가 배에�
 T39504	나도 근접 무기를 장착해야겠어. 아니면 뒤에 물러나 블래스터를 써야 해.
 T39505	먼저 <blbutton>으로 부상당한 캐릭터를 조종해. 방향 패드로 액션 메뉴의 아이콘을 좌우로 넘기다가 정보 상자에 "메드팩"이 보이면 멈춰.
 T39506	이 아이콘에서 깜빡이는 위아래 화살표를 봐. 이 아이콘에 쓸 수 있는 선택지가 둘 이상이라는 뜻이야. 메드팩과 고급 메드팩 중에서 골라야 해.
-T39507	방향 패드로 위아래로 넘겨서 메드팩과 고급 메드팩을 바꿔. <abutton>을 누르면 지금 조종 중인 캐릭터에게 고른 아이템을 써.
+T39507	방향 패드로 위아래로 넘겨서 메드팩과 고급 메드팩을 바꿔. <abutton>를 누르면 지금 조종 중인 캐릭터에게 고른 아이템을 써.
 T39510	맨 왼쪽 아이콘은 항상 대상에 대한 기본 행동이야. 문이나 컨테이너는 열기, 아군은 대화, 적은 공격. 두 번째 아이콘은 특기와 기술을 보여 줘.
 T39518	엔다 스파이어의 지도와 카스의 메시지 사본이 전자 일지에 있어. 혹시 서로 떨어질 경우를 대비해서.
 T39519	함께 움직여야 해. 혼자보다 파티로 움직이면 성공 확률이 더 높아.
@@ -29260,8 +29260,8 @@ T39536	좋아, 이동하자.
 T39538	너를 다시 파티 리더로 전환하려면 어떻게 하지?
 T39539	일지는 어떻게 써?
 T39541	출발하자.
-T39542	[<FullName>을(를) 파티 리더로 되돌립니다]\n[<abutton>을 눌러 계속합니다.]\n
-T39543	[트래스크가 파티에 합류했습니다.]\n[<abutton>을 누르면 파티 선택 화면으로 이동합니다.]
+T39542	[<FullName>을(를) 파티 리더로 되돌립니다]\n[<abutton>를 눌러 계속합니다.]\n
+T39543	[트래스크가 파티에 합류했습니다.]\n[<abutton>를 누르면 파티 선택 화면으로 이동합니다.]
 T39545	장비는 어디서 구하지?
 T39565	Electrical Arcing
 T39566	Radio Voices
@@ -29288,7 +29288,7 @@ T39586	wp_room8_03
 T39587	wp_room8_01
 T39588	wp_sithmove
 T39590	Quarters
-T39591	그런 다음 방향 패드로 액션 메뉴를 넘기다가 "은신"이 강조되면 <abutton>을 눌러.
+T39591	그런 다음 방향 패드로 액션 메뉴를 넘기다가 "은신"이 강조되면 <abutton>를 눌러.
 T39592	발생기가 위장 효과로 몸을 감싸 줄 테니 시스를 몰래 지나칠 수 있어. 다만 너무 가까이 가면 누가 있다는 걸 눈치챌 수 있으니 조심해.
 T39593	은신 기술은 어떻게 사용하죠?
 T39597	게임 속 일부 드로이드는 작동이 멈추었거나 손상되어 있으며, 플레이어가 수리할 수 있습니다. 이렇게 드로이드를 고치려면 수리 부품이 필요합니다.
@@ -29420,7 +29420,7 @@ T39738	경비병 이동
 T39739	당신에게서 포스의 힘이 느껴져요, 어르신. 하지만 다크 사이드의 기운은 느껴지지 않아요. 당신이 뭐라 하든 빛의 종이라고 생각해요.
 T39740	당신에게서 다크 사이드의 기운은 느껴지지 않아요, 어르신. 인정하든 말든 당신은 빛의 종이라는 느낌이 들어요.
 T39741	빛이니 어둠이니 하는 것에 얽매이지 않는 제다이를 만나니 좋군. 그런 얘기는 꽤 피곤하거든, 알지?
-T39742	[졸리가 파티에 합류했습니다.]\n[<abutton>을 누르면 파티 선택 화면으로 이동합니다.]\n
+T39742	[졸리가 파티에 합류했습니다.]\n[<abutton>를 누르면 파티 선택 화면으로 이동합니다.]\n
 T39746	역장 루프
 T39747	대형 벽난로
 T39748	임의 그림자 생물 소리
@@ -29988,7 +29988,7 @@ T40485	요즘 같은 시대엔 사람들이 좀 더 관대할 줄 알았는데. 
 T40486	캔더러스가 T3-M4 드로이드를 나한테 팔 거라고 하던데요.
 T40487	[설득] 그 드로이드를 공짜로 내놔. 안 그러면 다빅이 이 가게를 영영 닫아 버릴 거야!
 T40488	좋아요, 여기 2000크레딧이에요.
-T40489	[T3-M4가 파티에 합류했습니다.]\n[<abutton>을 누르면 파티 선택 화면으로 이동합니다.]
+T40489	[T3-M4가 파티에 합류했습니다.]\n[<abutton>를 누르면 파티 선택 화면으로 이동합니다.]
 T40491	*속삭임* 이 자를 지나가려면 변장 같은 게 필요하겠어.
 T40492	tar02_drdtalker
 T40493	tar02_lookat
@@ -30021,7 +30021,7 @@ T40522	드로이드 값은 다빅이 냈지만, 이번 임무를 맡긴 건 나�
 T40523	보통은 내가 직접 하겠지만 내가 누구 밑에서 일하는지 모두가 알아. 내가 시스 기지에 침입하면 코드를 되찾으려고 다빅의 저택에 군대를 보낼 거야. 그래서 네가 필요한 거지.
 T40524	왜 직접 하지 않죠?
 T40525	다빅의 드로이드를 가져가면 그가 화내지 않을까요?
-T40526	[캔더러스가 파티에 합류했습니다.]\n[캔더러스는 가벼운 부상을 재생시키는 특수 사이버네틱 임플란트를 갖고 있습니다.]\n[<abutton>을 누르면 파티 선택 화면으로 이동합니다.]
+T40526	[캔더러스가 파티에 합류했습니다.]\n[캔더러스는 가벼운 부상을 재생시키는 특수 사이버네틱 임플란트를 갖고 있습니다.]\n[<abutton>를 누르면 파티 선택 화면으로 이동합니다.]
 T40530	응급처치
 T40531	결투장
 T40532	[게임 곳곳에서 개조 가능 표시가 있는 무기와 방어구를 발견하게 됩니다. 이 아이템은 개조 아이템을 추가해 강화할 수 있습니다.]
@@ -30232,7 +30232,7 @@ T40774	다른 사람에게 옮기지 못하게 널 죽여 버려야겠군!
 T40775	다른 누구에게도 옮기지 못하게 널 죽여 버려야겠군!
 T40776	잠깐만. 이렇게 매몰차게 내치지 마. 가돈이 말하길 이 아가씨만이 우리를 벡 기지 안으로 들여보낼 수 있대.
 T40777	우키가 곁에 있으니 가끔 있는 라크굴 습격쯤은 감당할 수 있겠네.
-T40778	[미션이 파티에 합류했습니다.]\n[<abutton>을 누르면 파티 선택 화면으로 이동합니다.]
+T40778	[미션이 파티에 합류했습니다.]\n[<abutton>를 누르면 파티 선택 화면으로 이동합니다.]
 T40780	그러시겠죠, 아가씨. 다만 당신의 작은 환영 위원회가 사람들에게 나쁜 첫인상을 준다는 게 안타깝군요.
 T40781	이 행성은 정말 믿을 수 없어! 거지들까지 우리 돈을 뜯으려 하네.
 T40782	그러니까 그냥 우리에 가둬 놓는다는 거예요?
@@ -30255,8 +30255,8 @@ T40801	tar04_rakspawn
 T40802	마을 입구
 T40804	하수도로
 T40805	[자알바가 파티에 합류했습니다. 파티원은 한 번에 두 명까지만 함께할 수 있다는 점을 기억하세요. 나머지는 아파트에서 기다립니다.]
-T40806	[지도 화면에서 <abutton>을 눌러 접근할 수 있는 파티 선택 화면에서 파티원을 교체할 수 있습니다. 이 버튼은 위험 지역으로 간주되는 곳에서는 비활성화됩니다.]
-T40807	[<abutton>을 누르면 파티 선택 화면으로 이동합니다.]
+T40806	[지도 화면에서 <abutton>를 눌러 접근할 수 있는 파티 선택 화면에서 파티원을 교체할 수 있습니다. 이 버튼은 위험 지역으로 간주되는 곳에서는 비활성화됩니다.]
+T40807	[<abutton>를 누르면 파티 선택 화면으로 이동합니다.]
 T40808	가모리안 정예병
 T40809	가모리안 순찰대
 T40810	막힌 문
@@ -30404,7 +30404,7 @@ T41004	상인 순찰
 T41009	듄 해로
 T41010	경비 순찰 1
 T41011	경비 순찰 2
-T41012	[HK-47이 파티에 합류했습니다.]\n[<abutton>을 누르면 파티 선택 화면으로 이동합니다.]
+T41012	[HK-47이 파티에 합류했습니다.]\n[<abutton>를 누르면 파티 선택 화면으로 이동합니다.]
 T41013	[성공] [그의 얼굴이 갑자기 몹시 추운 듯 창백해진다. 떠나는 것이 그의 머릿속에서 가장 중요한 일이 되었음이 분명하다.]
 T41014	[포스 설득] 떠나라. 지금 당장.
 T41015	[성공] [코마드는 당신의 영향을 감지하고 눈을 가늘게 뜨지만 거부하지 못한다. 더 나은 모습을 기대했다는 듯, 당신의 행동에 슬퍼하는 것 같다.]
@@ -30837,18 +30837,18 @@ T41864	시체 - 랭코어
 T41865	시체 - 크레이트 드래곤
 T41866	[아토 시티 출입이 거부되었다.]
 T41867	이제 파다완으로 받아들여졌으니, 제다이 평의회가 더 큰 그림과 당신이 해야 할 일을 알려 줄지도 모른다.
-T41868	<abutton>을 누르면 강조된 전투 특기가 발동됩니다. 캐릭터가 사용할 수 있는 전투 특기는 액션 메뉴의 두 번째 아이콘에 나타납니다.
-T41869	액션 메뉴에서 수류탄이 강조된 상태로 <abutton>을 누르면 선택한 대상에게 던집니다. 수류탄 폭발 범위에 있는 모든 이는 아군을 포함하여 영향을 받습니다.
-T41870	액션 메뉴에서 지뢰가 강조된 상태로 <abutton>을 누르면 지뢰를 설치합니다. 적의 지뢰를 해체하고 회수하여 나중에 쓸 수 있도록 자신의 인벤토리에 추가할 수도 있습니다.
-T41871	액션 메뉴의 다섯 번째 아이콘에서 강조된 방어형 포스 능력을 발동하려면 <abutton>을 누르세요. 일부 포스 능력은 사용하는 제다이에게만, 일부는 파티 전체에게 영향을 줍니다.
-T41872	액션 메뉴의 세 번째 아이콘에서 강조된 공격형 포스 능력을 발동하려면 <abutton>을 누르세요. 일부 포스 능력은 단일 대상에게만, 일부는 대상 주변 지정 범위 내의 모든 적에게 영향을 줍니다.
+T41868	<abutton>를 누르면 강조된 전투 특기가 발동됩니다. 캐릭터가 사용할 수 있는 전투 특기는 액션 메뉴의 두 번째 아이콘에 나타납니다.
+T41869	액션 메뉴에서 수류탄이 강조된 상태로 <abutton>를 누르면 선택한 대상에게 던집니다. 수류탄 폭발 범위에 있는 모든 이는 아군을 포함하여 영향을 받습니다.
+T41870	액션 메뉴에서 지뢰가 강조된 상태로 <abutton>를 누르면 지뢰를 설치합니다. 적의 지뢰를 해체하고 회수하여 나중에 쓸 수 있도록 자신의 인벤토리에 추가할 수도 있습니다.
+T41871	액션 메뉴의 다섯 번째 아이콘에서 강조된 방어형 포스 능력을 발동하려면 <abutton>를 누르세요. 일부 포스 능력은 사용하는 제다이에게만, 일부는 파티 전체에게 영향을 줍니다.
+T41872	액션 메뉴의 세 번째 아이콘에서 강조된 공격형 포스 능력을 발동하려면 <abutton>를 누르세요. 일부 포스 능력은 단일 대상에게만, 일부는 대상 주변 지정 범위 내의 모든 적에게 영향을 줍니다.
 T41873	액션 메뉴의 각 아이콘마다 여러 기술, 특기 또는 능력을 가질 수 있습니다. 방향 패드로 위아래로 스크롤하여 다양한 선택지를 넘겨 보세요.
 T41874	<whbutton>을 누르면 게임이 일시정지됩니다. 일시정지 중에는 파티에 명령을 내릴 수 있습니다. 일시정지를 해제하려면 <whbutton>을 다시 누르세요.
 T41875	"START"로 캐릭터 기록지, 인벤토리, 지도, 일지 및 기타 메뉴에 접근할 수 있습니다. 왼쪽과 오른쪽 트리거로 메뉴 화면을 넘길 수 있습니다. "START"를 누르면 메뉴를 나가 일반 플레이로 돌아갑니다.
 T41876	왼쪽과 오른쪽 트리거로 선택 가능한 대상을 넘깁니다. 전투 중에는 적대 대상만 선택할 수 있습니다.
-T41877	<abutton>을 눌러 가속하고 기어를 변속하세요. 왼쪽 썸스틱으로 장애물을 피하고 가속 패드를 밟으세요.
+T41877	<abutton>를 눌러 가속하고 기어를 변속하세요. 왼쪽 썸스틱으로 장애물을 피하고 가속 패드를 밟으세요.
 T41878	각 파티원의 기본 행동은 스크립트 화면에서 조정할 수 있습니다.
-T41879	장비 화면에서 <abutton>을 누르면 강조된 인벤토리 슬롯에 장착할 수 있는 아이템 목록이 나타납니다.
+T41879	장비 화면에서 <abutton>를 누르면 강조된 인벤토리 슬롯에 장착할 수 있는 아이템 목록이 나타납니다.
 T41880	메시지 화면에는 획득한 경험치, 공격 및 피해 굴림, 다크 사이드/라이트 사이드 변동 등 게임 관련 데이터가 표시됩니다.
 T41881	지도 화면에는 레벨의 탐험한 지역과 파티의 위치가 표시됩니다. 중요한 지역을 나타내는 지도 메모도 있습니다. 일부 레벨(도시 지역 등)은 탐험하기 전에 전체가 지도에 표시됩니다.
 T41882	진행 중인 퀘스트 화면에는 현재 모험에 관한 중요한 정보가 있습니다. 게임 내내 힌트와 안내를 얻으려면 이 일지를 참고하세요.
@@ -31031,7 +31031,7 @@ T42134	Miss
 T42136	파티 소지품 화면에는 다른 파티원이나 기지의 동료가 장착하지 않은 모든 아이템 목록이 표시됩니다. 이 소지품은 모든 파티원이 공유합니다.
 T42137	적을 발견하면 게임이 일시정지되고 선택 조준선이 빨간색으로 표시됩니다. 좌우 트리거로 적대 대상을 순환 선택할 수 있습니다. 이 자동 일시정지 옵션은 옵션 화면에서 끌 수 있습니다.
 T42140	새 슬롯에 저장하려면 블록 <CUSTOM0>개를 더 확보해야 합니다.\n\n기존 저장 게임을 삭제하거나 덮어써야 합니다.
-T42141	Xbox에 게임을 저장할 빈 블록이 부족합니다. 블록 <CUSTOM0>개를 더 확보해야 합니다. 저장하지 않고 계속하려면 <abutton>, 블록을 더 확보하려면 <bbutton>을 누르세요.
+T42141	Xbox에 게임을 저장할 빈 블록이 부족합니다. 블록 <CUSTOM0>개를 더 확보해야 합니다. 저장하지 않고 계속하려면 <abutton>, 블록을 더 확보하려면 <bbutton>를 누르세요.
 T42142	피드백 표시
 T42143	대화 표시
 T42144	최대 민첩 보너스
@@ -31063,8 +31063,8 @@ T42183	이 레벨에서 이 특기를 자동으로 얻습니다. 선택 해제�
 T42184	이 특기를 선택하기 위한 전제 조건을 아직 충족하지 못했거나, 이 계열의 이전 특기를 아직 선택하지 않았습니다.
 T42185	이미 가진 능력은 선택 해제할 수 없습니다.
 T42186	이 능력을 선택하기 위한 전제 조건을 아직 충족하지 못했거나, 이 계열의 이전 능력을 아직 선택하지 않았습니다.
-T42187	새로운 특기를 얻었습니다. 계속하기 전에 <xbutton>으로 새 특기를 선택해야 합니다.
-T42188	새로운 능력을 얻었습니다. 계속하기 전에 <xbutton>으로 새 능력을 선택해야 합니다.
+T42187	새로운 특기를 얻었습니다. 계속하기 전에 <xbutton>로 새 특기를 선택해야 합니다.
+T42188	새로운 능력을 얻었습니다. 계속하기 전에 <xbutton>로 새 능력을 선택해야 합니다.
 T42190	\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n프로그래밍\n\n\n프로그래머\nMARC AUDY\nROBERT BABIAK\nSOPHIA CHAN\nHOWARD CHUNG\nMICHAEL DEVINE\nDAN FESSENDEN\nAARYN FLYNN\nJANICE THOMS\n\n그래픽 프로그래머\nJOHN BIBLE\nPAT CHAN\nPETER WOYTIUK\n\n툴 프로그래머\nOWEN BORSTAD\nTOM ZAPLACHINSKI\n\n바이오웨어 수석 툴 프로그래머\nDON MOAR\n\n바이오웨어 프로그래밍 디렉터\nSCOTT GREIG\n\n추가 프로그래밍\nBROOK BAKAY\nKORIN BAMPTON\nROB BOYD\nMARK BROCKINGTON\nBRENON HOLMES\nSTAN MELAX\nCHARLES RANDALL\nDON YAKIELASHEK\n\n\n디자인\n\n\n수석 기술 디자이너\nPRESTON WATAMANIUK\n\n수석 작가\nDREW KARPYSHYN\n\n디자이너\nJASON BOOTH\nDAVID GAIDER\nLUKE KRISTJANSON\nCORI MAY\nANDREW "COLONEL_BOB" NOBBS\nBRAD PRINCE\nAIDAN SCANLAN\nPETER THOMAS\nJOHN WINSKI\n\n\n\n오디오\n\n\n사운드 구현 / 추가 사운드 디자인\nDAVID CHAN\nJOHN HENKE\nSTEVE SIM\n\n\n\n아트\n\n\n3D 아티스트\nDEAN ANDERSEN\nNOLAN CUNNINGHAM\nMIKE GRILLS\nLINDSAY JORGENSEN\nJESSICA MIH\nMATTHEW (JOONSEO) PARK\nARUN RAM-MOHAN\nSEAN SMAILES\nMIKE SPALDING\nJASON SPYKERMAN\nMICHAEL TROTTIER\n\n2D 아티스트\nSUNG KIM\nMIKE LEONARD\nROB SUGAMA\nRION SWANSON\n\n테크니컬 아티스트\nHARVEY FONG\nTOBYN MANTHORPE\n\n3D 시각 효과 아티스트\nALEX SCOTT\n\n2D GUI 아트\nROB SUGAMA\n\n추가 아트\nMATT GOLDMAN\n\n콘셉트 아트\nJOHN GALLAGHER\nCASEY HUDSON\nSEAN SMAILES\nMIKE SPALDING\nDEREK WATTS\n\n바이오웨어 콘셉트 아트 디렉터\nJOHN GALLAGHER\n\n바이오웨어 프로모션 아트 디렉터\nMIKE SASS\n\n프로모션 아티스트\nTODD GRENIER\nMIKE SASS\n\n\n\n애니메이션\n\n\n인게임 애니메이션\nCARMAN CHEUNG\nCHRIS HALE\nMARK HOW\nRICK LI\nKEES RIJNEN\nJOHN SANTOS\nLARRY STEVENS\nHENRIK VASQUEZ\n\n컷신 디렉터 / 바이오웨어 아트 디렉터\nDAVID HIBBELN\n\n수석 컷신 애니메이터\nTONY DE WAAL\n\n사전 렌더링 컷신 아티스트\nCHRIS MANN\nSHERRIDON ROUTLEY\nGINA WELBOURN\nSHANE WELBOURN\n\n인게임 컷신 애니메이터\nCARMAN CHEUNG\nMARK HOW\nRICK LI\nKEES RIJNEN\nLARRY STEVENS\nHENRIK VASQUEZ\n\n\n\n품질 보증\n\n\n품질 보증\nALAIN BAXTER\nDERRICK COLLINS\nNATHAN FREDERICK\nMITCHELL T. FUJINO\nKEITH "K2" HAYWARD\nSCOTT HORNER\nCURTIS KNECHT\nBOB MCCABE\nRYAN PLAMONDON\nCHRIS PRIESTLY\nIAIN STEVENS-GUILLE\nSTANLEY WOO\n\n바이오웨어 품질 보증 디렉터\nPHILLIP DEROSA\n\n\n\n바이오웨어 마케팅 / 커뮤니케이션\n\n\n마케팅 디렉터\nSCOTT MCLAUGHLAN\n\n커뮤니케이션 코디네이터\nTERESA COTESTA\n\n커뮤니케이션 어소시에이트\nTOM OHLE\n\n커뮤니케이션 매니저\nBRAD GRIER\n\n수석 웹 개발자\nROBIN MAYNE\n\n웹 개발자\nJEFF MARVIN\nDULEEPA "DUPS" WIJAYAWARDHANA\n\n커뮤니티 매니저\nJAY WATAMANIUK\n\nXbox Live 콘텐츠 코디네이터\nDEREK FRENCH\n\n\n\n바이오웨어 경영지원\n\n\n공동 CEO\nRAY MUZYKA       GREG ZESCHUK\n\n재무 디렉터\nRICHARD IWANIUK\n\n인사 디렉터\nMARK KLUCHKY\n\n회계\nJO-MARIE LANGKOW\n\n급여/복리후생 담당\nKELLEY GRAINGER\n\n인사 코디네이터\nTHERESA BAXTER\n\n인사 어시스턴트\nLEANNE KOROTASH\n\n수석 시스템 관리자\nCHRIS ZESCHUK\nCRAIG MILLER\n\n시스템 관리자\nBRETT TOLLEFSON\nJULIAN KARST\nNILS KUHNERT\n\n리셉셔니스트\nAGNES GOLDMAN\n\n특별 감사\nSCOTT GREIG\nDIARMID CLARKE\nJONATHAN EPP\nCHRIS CHRISTOU\nBRENT KNOWLES\nKEVIN MARTENS\nDEO PEREZ\nKEITH WARNER\nDAN WHITESIDE\n\n\n\n\n\n- LUCASARTS -\n\n\n\n\n프로듀서\nMICHAEL GALLO\n\n어시스턴트 프로듀서\nJULIO TORRES\n\n콘텐츠 코디네이터\nJUSTIN LAMBROS\n\n\n\n품질 보증\n\n\n공동 수석 테스터\nPHILLIP "DARTH BLAH" BERRY\nKIP "TWENTYSEVEN" BUNYEA\n\n어시스턴트 수석 테스터\nMATTHEW "KING OF HOT SAUCE" KEAST\n\n테스터\nTONY "CENSORED" CHRISTOPHER\nRANDY "SHO-NUFF" CHU\nNICK DENGLER\nADAM "MAN OF VISION" GOODWIN\nSONY GREEN\nHENRY "LORD OF THE PIT" HALL\nBRANDON GABRIEL ZACHARY HUTT\nBRADLEY "WESSIDE" JOHNSON\nCLAY "RULES LAWYER" NORMAN\nCHRIS THOMAS\nMAXIMILIAN ALEXANDER ROGHI\nJUSTIN "ORIGAMI" VANALSTYNE\nGREG YUNGMAN\n\n\n\n사운드\n\n\n수석 사운드 디자이너\nJULIAN KWASNESKI\n\n추가 사운드 디자인\nPAUL GORMAN\nTODD DAVIES\nCLINT BAJAKIAN\n\n컷신 믹싱\nJORY PRUM\n\n오리지널 스타워즈 효과음\nBEN BURTT\n\n\n\n음악\n\n\n오리지널 음악 작곡\nJEREMY SOULE\nARTISTRY ENTERTAINMENT INC.\n\n오리지널 스타워즈 음악 작곡\nJOHN WILLIAMS (P) AND (C) LUCASFILM\n& TM. ALL RIGHTS RESERVED.\nUSED UNDER AUTHORIZATION. PUBLISHED BY\nBANTHA MUSIC (BMI) ADMINISTERED BY AND/OR\nCOPUBLISHED WITH WARNER-TAMERLANE MUSIC\nPUBLISHING CORP.\n\n\n\n음성\n\n\n음성 연출\nDARRAGH O'FARRELL\n\n수석 음성 편집자\nCINDY WONG\n\n어시스턴트 음성 편집자\nHARRISON DEUTSCH\nCOYA ELLIOTT\n\n음성 및 국제 코디네이터\nJENNIFER SLOAN\n\n음성 녹음 장소\nSCREEN MUSIC STUDIOS\n\n출연진\n\n주요 캐릭터\n\n바스틸라 샨\nJENNIFER HALE\n\n카스 오나시\nRAPHAEL SBARGE\n\n다스 말락\nRAFAEL FERRER\n\n캔더러스 오르도\nJOHN CYGAN\n\nHK-47\nKRISTOFFER TABORI\n\n졸리 빈도\nKEVIN MICHAEL RICHARDSON\n\n주하니\nCOURTENAY TAYLOR\n\n미션 바오\nCAT TABER\n\n브룩 마스터\nED ASNER\n\n추가 음성 출연\nANDRE SOGLIUZZO\nAPRIL STEWART\nBILL E. MARTIN\nBRIAN GEORGE\nCAM CLARKE\nCAROLYN SEYMOUR\nCHARITY JAMES\nCHARLES DENNIS\nDAN HAGEN\nDARAN NORRIS\nETHAN PHILLIPS\nFRANK WELKER\nGREGG BERGER\nGREY DELISLE\nHILLARY HUBER\nJ. KAREN THOMAS\nJAMES HORAN\nJASON MARSDEN\nJESS HARNELL\nJIM WARD\nKEVIN SCHON\nKIMBERLY BROOKS\nKRISTOFFER TABORI\nLIZ MARKS\nLLOYD SHERR\nMICHAEL GOUGH\nMICHAEL RALPH\nNATHAN CARLSON\nNEIL KAPLAN\nNEIL ROSS\nNICK JAMESON\nPAT FRALEY\nPAT PINNEY\nPAUL AMENDT\nPHIL LAMARR\nRINO ROMANO\nROBIN ATKIN DOWNES\nROBIN SACHS\nSIMON TEMPLEMAN\nSTEVE BLUM\nSUMALEE MONTANO\nTAMARA PHILLIPS\nTOM KANE\n\n\n\n국제 현지화\n\n\n국제 제작 매니저\nDARREN HEDGES\n\n국제 프로듀서\nBRYAN DAVIS\n\n국제 수석 테스터\nDAVID CHAPMAN\n\n\n\n마케팅 및 홍보\n\n\n제품 마케팅 매니저\nDAVID ZEMKE\n\n홍보 디렉터\nTOM SARRIS\n\n홍보 매니저\nHEATHER TWIST PHILLIPS\n\n홍보 전문가\nALEXIS MERVIN\n\n인터넷 커뮤니티 관계 전문가\nRONDA SCOTT\n\n인터넷 마케팅\nJIM PASSALACQUA\nMELISSA FEDEROFF\nTONY DEWEESE\n\n국제 마케팅 / 홍보\nKATHY APOSTOLI-GREENE\n\n설명서 편집\nBRETT RECTOR\n\n설명서 집필\nMICHAEL GALLO\nJAMES OHLEN\nLUKE KRISTJANSON\nDREW KARPYSHYN\n\n설명서 디자인\nBEELINE GROUP\n\n\n\n영업 및 운영\n\n\n영업 디렉터\nMEREDITH CAHILL\n\n영업 코디네이터\nMIKE MAGUIRE\n\n영업 분석가\nGREG ROBLES\n\n채널 마케팅 매니저\nTIM MOORE\n\n채널 마케팅 전문가\nKATY WALDEN\n\n영업 운영 디렉터\nJASON HORSTMAN\n\n자재 매니저\nEVELYNE BOLLING\n\n\n\n품질 서비스\n\n\n품질 서비스 매니저\nPAUL PURDY\n\n품질 보증 감독\nCHIP HINNENBERG\n\n제품 지원 감독\nJAY GERACI\n\nDVD / CD 제작 여신들\nWENDY KAPLAN\nKELLIE WALKER\n\nLucasArts I.S.\nCHRIS BRODY\nJIM CARPENTER\nJOHN DOAK\nJOHN VON EICHHORN\nJOHN "GRANDPA" HANNON\nDARYLL JACOBSON\nCHRIS MCALLISTER\nGARY PFEIFFER\nRICHARD QUINONES\nJOE SHUM\nVICTOR TANCREDI-BALLUGERA\nCHAD WILLIAMS\n\n\n루카스필름 라이선싱\nSTACY CHEREGOTIS\nCHRIS GOLLAHER\nKRISTI KAUFMAN\n\n\n특별 감사\nADRIA WILSON\nANDY ALAMANO\nBRENT OSTER\nBRETT SCHNEPF\nCAMELA MCLANAHAN\nCANDICE GINDY\nCLINT YOUNG\nDAN MARTINEZ\nDENISE GOLLAHER\nDONNA CZERWINSKI\nEMILY DUVAL\nHADEN BLACKMAN\nJAMES MILLER\nJANNETT SHIRLEY-PAUL\nJEFF KLIMENT\nJOHN CARSEY\nJON KNOWLES\nK.C. COLEMAN\nKAREN CHELINI\nLEC-RPM\nLELAND CHEE\nLISA SWART\nLIZ ALLEN\nMALCOLM JOHNSON\nMARK BARBOLAK\nMARY BIHR\nMATT URBAN\nMATTHEW FILLBRANDT\nMIKE NELSON\nPEGGY ARY\nRACHEL HARDWICK\nRANDY BREEN\nREEVE THOMPSON\nRJ BERG\nSETH STEINBERG\nSHARA MILLER\nSIMON JEFFERY\nSTEVE MATULAC\nTINA CARTER\nTOM MCCARTHY\n\n\n\n\n개발: 바이오웨어\nwww.bioware.com\n\n유통: 루카스아츠\nwww.lucasarts.com\n\n스타워즈:\n구공화국의 기사단\nwww.swkotor.com\n\n\n\n각별한 감사\nGEORGE LUCAS\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n
 T42192	타투인 환영
 T42193	마나안 환영
@@ -31254,12 +31254,12 @@ T42451	켜짐: 피드백 아이콘이 나타날 때마다 상태 요약 팝업 �
 T42453	켜짐: 썸스틱을 위로 움직이면 시점이 아래로 회전합니다.\n\n꺼짐: 썸스틱을 위로 움직이면 시점이 위로 회전합니다.
 T42455	파란색 아이콘은 자신이나 파티에게 사용하는 포스 능력을 나타냅니다. 이 능력들은 대상을 지정하지 않습니다.
 T42456	빨간색 아이콘은 적에게 사용하는 포스 능력을 나타냅니다. 이 능력들은 모두 대상을 지정합니다.
-T42457	적을 발견하면 <abutton>을 한 번 눌러 전투 모드에 들어가세요. 그러면 선택한 대상에 카메라가 고정되고 캐릭터가 매 라운드 공격합니다.
+T42457	적을 발견하면 <abutton>를 한 번 눌러 전투 모드에 들어가세요. 그러면 선택한 대상에 카메라가 고정되고 캐릭터가 매 라운드 공격합니다.
 T42458	대상을 명중시킬 확률은 능력치와 보이지 않는 전투 굴림으로 결정됩니다. 전투는 조준, 캐릭터의 움직임, 대상의 움직임에 영향을 받지 않습니다.
-T42459	기억하세요: 적과 교전하려면 <abutton>을 한 번만 누르세요. 매 라운드 대상을 자동으로 공격합니다. 새로운 대상을 선택하기 전까지는 <abutton>을 다시 누를 필요가 없습니다.
+T42459	기억하세요: 적과 교전하려면 <abutton>를 한 번만 누르세요. 매 라운드 대상을 자동으로 공격합니다. 새로운 대상을 선택하기 전까지는 <abutton>를 다시 누를 필요가 없습니다.
 T42460	전투 중에는 행동 메뉴를 사용해 매 라운드 아이템, 특기, 포스 능력을 발동할 수 있습니다. 그렇지 않으면 캐릭터가 매 라운드 기본 공격을 자동으로 수행합니다.
-T42461	<xbutton>을 누르면 전투 행동을 수행합니다. <abutton>과 달리 <xbutton>은 행동을 행동 스택에 추가합니다. <xbutton>을 여러 번 눌러 여러 행동을 스택, 즉 '대기열'에 추가할 수 있으며, 추가한 순서대로 수행됩니다.
-T42462	<ybutton>은 전투 중에만 사용해야 합니다. <ybutton>을 누르면 행동 대기열에서 행동 하나가 취소됩니다. 대기열에 행동이 여러 개 있다면 <ybutton>은 가장 최근에 추가된 행동을 취소합니다.
+T42461	<xbutton>를 누르면 전투 행동을 수행합니다. <abutton>와 달리 <xbutton>는 행동을 행동 스택에 추가합니다. <xbutton>를 여러 번 눌러 여러 행동을 스택, 즉 '대기열'에 추가할 수 있으며, 추가한 순서대로 수행됩니다.
+T42462	<ybutton>는 전투 중에만 사용해야 합니다. <ybutton>를 누르면 행동 대기열에서 행동 하나가 취소됩니다. 대기열에 행동이 여러 개 있다면 <ybutton>는 가장 최근에 추가된 행동을 취소합니다.
 T42463	구역 이동 시 게임이 자동 저장됩니다. 단, 최근 15분 이내에 자동 저장된 경우는 제외됩니다.
 T42464	해당 기술을 올릴 기술 포인트가 부족합니다.
 T42465	정말 은신처로 돌아가시겠습니까?
@@ -34961,7 +34961,7 @@ T47859	목표로 가는 길이 막혀 있다.
 T47860	게임 옵션을 불러올 수 없어 기본 설정으로 초기화합니다.  계속하려면 'A'를 누르십시오.
 T47861	한 지역에는 동시에 지뢰를 15개까지만 설치할 수 있다.  더 설치하려면 설치한 지뢰 일부를 회수하거나 폭파해야 한다.
 T47862	[포로는 멍한 상태다.  공화국 장교가 자백제를 주사한 상태다. 이제 그를 설득해 당신과 대화하게 만드는 것은 당신에게 달렸다.]
-T47863	<abutton>을 눌러 건너뛰기
+T47863	<abutton>를 눌러 건너뛰기
 T47864	영상을 건너뛰는 중...
 T47865	수석 애니메이터\n스티브 길모어
 T47866	보조 수석 프로그래머\n라이언 호일
@@ -35998,8 +35998,8 @@ T42131	'유일자'가 죽었으므로 검은 라카타의 잔해를 뒤져 에�
 T42135	대시보드를 여시겠습니까? \n\n계속하려면 'A'를, \n이전 화면으로 돌아가려면 'B'를 누르세요.\n
 T42139	대시보드를 여시겠습니까? \n\n저장하지 않은 게임은 모두 사라집니다.\n\n대시보드로 이동하려면 'A'를, \n이전 화면으로 돌아가려면 'B'를 누르세요.\n
 T42407	새로운 다운로드 콘텐츠가 있습니다. 옵션에서 다운로드하세요.
-T42430	<abutton> 대신 <xbutton>을 사용해 행동을 수행할 수 있습니다. 이렇게 하면 행동이 즉시 수행되지 않고 행동 대기열에 추가됩니다.
-T42431	<ybutton>으로 행동 대기열을 편집할 수 있습니다. <ybutton>을 누르면 행동 대기열의 가장 왼쪽 행동이 삭제됩니다.
+T42430	<abutton> 대신 <xbutton>를 사용해 행동을 수행할 수 있습니다. 이렇게 하면 행동이 즉시 수행되지 않고 행동 대기열에 추가됩니다.
+T42431	<ybutton>로 행동 대기열을 편집할 수 있습니다. <ybutton>를 누르면 행동 대기열의 가장 왼쪽 행동이 삭제됩니다.
 T42532	구역 안에는 들어갔지만 통역해 줄 사람이 없으면 샌드 피플과 의사소통은 불가능했을 것이다. 다행히 너무 눈에 띄지 않았고, 몰래 빠져나왔을 때 바깥 터렛들도 여전히 당신을 무시했다.
 T42543	Short excited R2-D2 like sounds.  Not actual text to be translated.\n
 T42545	Inquisitive beep. Not actual text to be translated.\n

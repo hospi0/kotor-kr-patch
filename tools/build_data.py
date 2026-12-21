@@ -14,7 +14,7 @@ MENU_FONT = 'fnt_console'      # 12-19 6차: 메뉴 글꼴 이름 → fnt_consol
 SINGLE_FONT = True             # 12-19 10차: 5차(글꼴 하나로 전부 = 다 나옴)로 되돌림 — gui 의 dialogfont16x16·fnt_console 전부 → fnt_d16x16, 그 자리에 16px 메뉴 치수 한글 글꼴
 #   (6~9차: 한글 큰 글꼴이 둘이면 fnt_d16x16 텍스처 객체 폭이 111 로 들어가 폭 1px = 줄무늬, 스테이트 t8·t9 같은 값)
 MINI_HIDE_FONTS = True         # 12-19 18차: miniglobaldx 엔 한글 글꼴 안 넣고 원래 글꼴 항목을 숨김(상주 메모리 1.24MB 줄임)
-GUI_PAD = 12288               # 캐시 gui.bif 와 크기가 달라야 새로 복사됨(9차 4096, 10·11차 8192, 12차~ 12288)
+GUI_PAD = 16384               # 캐시 gui.bif 와 크기가 달라야 새로 복사됨(9차 4096, 10·11차 8192, 12차~ 12288, 12-21 카메라 정렬 16384)
 GUI_STRREF = {}
 DISC = os.path.join(ROOT, 'work', 'disc'); OUT = os.path.join(ROOT, 'work', 'build')
 
@@ -30,7 +30,19 @@ def charmap():
     return m
 
 
+# 12-21 하스피(스위치 1편 «<A>을 눌러» → «A를»): A·B·X·Y 단추 토큰은 받침 없는 글자(에이·비·엑스·와이) → 뒤 조사를 받침 없는 꼴로
+#  (번역 표뿐 아니라 보충·전용 번역까지 다 거치도록 대사 파일을 만드는 마지막 자리에서) · whbutton·blbutton 은 기종마다 그림이 달라 그대로
+BTN_JOSA_K = [('을(를)', '를'), ('을', '를'), ('은', '는'), ('이', '가'), ('과', '와'), ('으로', '로'), ('이나', '나'), ('이라', '라')]
+
+
+def button_josa(t):
+    for a, b in BTN_JOSA_K:
+        t = re.sub(r'(<[abxy]button>)' + re.escape(a) + (r'(?![가-힣])' if a in ('을', '은', '이', '과') else ''), r'\1' + b, t)
+    return t
+
+
 def encode(s, cm, sid):
+    s = button_josa(s)                         # 12-21 단추 토큰 뒤 조사
     out = bytearray()
     for ch in s:
         if ord(ch) < 0x80:
@@ -93,6 +105,56 @@ def build_tlk():
     print('dialog.tlk 문자열 %d · 번역 넣음 %d · %d B' % (n, done, len(out)))
 
 
+# 12-21 하스피 제보 «A 버튼과 글자 사이가 너무 넓다»(1·2편): 카메라 화면 LBL_RETURN(110~562) 가운데 정렬(18) — 한글이 짧아 단추(LBL_A 78~110)와 벌어짐
+#  → 왼쪽 정렬(17, 세로 가운데 그대로) + 칸 시작을 단추 바로 오른쪽(114). 함수는 2편 build_data.gff_extent 그대로(EXTENT·TEXT 정수 값 제자리)
+GUI_EXTENT = {'computercamera': {('LBL_RETURN', 'LEFT'): (110, 114), ('LBL_RETURN', 'WIDTH'): (452, 448), ('LBL_RETURN', 'ALIGNMENT'): (18, 17)}}
+
+
+def gff_extent(d, base, edits):
+    """GFF(bytearray d, 시작 base) 안 TAG 가 붙은 구조의 EXTENT 정수 값만 제자리로 — 칸마다 정확히 한 번"""
+    so, sc, fo, fc, lo, lc, fdo, fdl, fio, fil, lio, lil = struct.unpack_from('<12I', d, base + 8)
+    labels = [bytes(d[base + lo + 16 * i:base + lo + 16 * i + 16]).rstrip(b'\0').decode() for i in range(lc)]
+    def fields(si):
+        t, o, n = struct.unpack_from('<iII', d, base + so + 12 * si)
+        return [o] if n == 1 else list(struct.unpack_from('<%dI' % n, d, base + fio + o))
+    def get(fi): return struct.unpack_from('<III', d, base + fo + 12 * fi)
+    done = {}
+    def walk(si, tag):
+        fl = fields(si); mytag = tag
+        for fi in fl:
+            t, l, v = get(fi)
+            if labels[l] == 'TAG' and t == 10:
+                n = struct.unpack_from('<I', d, base + fdo + v)[0]; mytag = bytes(d[base + fdo + v + 4:base + fdo + v + 4 + n]).decode('latin1')
+        for fi in fl:
+            t, l, v = get(fi)
+            if t == 14:
+                if labels[l] in ('EXTENT', 'TEXT'):                 # 12-21: TEXT 안 ALIGNMENT 도(정수 값 제자리)
+                    for fj in fields(v):
+                        t2, l2, v2 = get(fj); key = (mytag, labels[l2])
+                        if key in edits:
+                            old, new = edits[key]; assert t2 == 5 and v2 == old, (key, t2, v2)
+                            struct.pack_into('<i', d, base + fo + 12 * fj + 8, new); done[key] = done.get(key, 0) + 1
+                else: walk(v, mytag)
+            elif t == 15:
+                n = struct.unpack_from('<I', d, base + lio + v)[0]
+                for x in struct.unpack_from('<%dI' % n, d, base + lio + v + 4): walk(x, mytag)
+    walk(0, '')
+    assert set(done) == set(edits) and all(c == 1 for c in done.values()), done
+    return len(done)
+
+
+def gui_extent(g):
+    """gui.bif(bytearray) 안 GUI_EXTENT 의 GUI 자원마다 gff_extent"""
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import aurora
+    key = aurora.Key(os.path.join(DISC, 'chitin.key')); nv, nf, vo = struct.unpack_from('<III', g, 8); ne = 0
+    for nm, ed in GUI_EXTENT.items():
+        ri = key.res[(nm, 2047)][1]
+        ent = [(off, sz) for k_ in range(nv) for rid, off, sz, typ in [struct.unpack_from('<IIII', g, vo + 16 * k_)] if rid & 0xFFFFF == ri]
+        assert len(ent) == 1 and g[ent[0][0]:ent[0][0] + 4] == b'GUI ', (nm, ent)
+        ne += gff_extent(g, ent[0][0], ed)
+    return ne
+
+
 def gui_strref(g):
     """gui.bif(bytearray) 안 GUI GFF 의 TEXT 구조체: TEXT(CExoString) 가 GUI_STRREF 키와 같고 STRREF=-1 이면 새 번호로(제자리 4B)"""
     nv, nf, vo = struct.unpack_from('<III', g, 8); hit = 0; seen = set()
@@ -152,6 +214,7 @@ def main():
                 L = len(m.group()); g[m.start():m.start() + L] = (b'\x0afnt_d16x16' + b'\0' * L)[:L]; n += 1
         assert n == 577 + 553, n
         print('gui 직접 글 STRREF', gui_strref(g), '곳')
+        print('GUI 칸 값', gui_extent(g), '곳(%s)' % ', '.join(GUI_EXTENT))
         g += b'\0' * GUI_PAD
         open(os.path.join(OUT, 'gui.bif'), 'wb').write(g); print('gui.bif 글꼴 이름', n, '곳 → fnt_d16x16')
         k = bytearray(open(os.path.join(DISC, 'chitin.key'), 'rb').read())

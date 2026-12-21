@@ -28,6 +28,12 @@ def charset():
     for p in glob.glob(os.path.join(ROOT, 'data', 'ko', 'unused_ko_*.tsv')):   # 12-19 «안 쓰는 줄» 번역
         for l in list(open(p, encoding='utf-8'))[1:]:
             s.update(ch for ch in l.split('\t', 1)[-1] if '가' <= ch <= '힣')
+    # 12-21 ★글자 순서 고정(하스피 «엑스박스 업데이트할 때마다 글자 칸 밀려서 소총이 소촌이 된다»):
+    #  세이브에 아이템 이름이 부호 바이트로 남으므로, 배포한 순서(data/charmap_v09.tsv = v0.9 18차 1,337자)는 그대로 두고 새 글자만 뒤에 붙인다(2편 11차와 같음)
+    base = os.path.join(ROOT, 'data', 'charmap_v09.tsv')
+    if os.path.exists(base):
+        old = [l.split('\t')[0] for l in list(open(base, encoding='utf-8'))[1:]]
+        return old + [e for e in EXTRA if e not in old] + sorted(s - set(old) - set(EXTRA))
     return sorted(s) + EXTRA
 
 

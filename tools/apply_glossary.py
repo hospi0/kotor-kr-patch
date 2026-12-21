@@ -162,6 +162,17 @@ def side_fix(src, k, hits):
     return k
 
 
+# 12-21 하스피(스위치 1편 초반 선택지 «<A>을 눌러» → «A를»): A·B·X·Y 단추 토큰은 받침 없는 글자(에이·비·엑스·와이)
+#  → 뒤 조사를 받침 없는 꼴로. whbutton·blbutton 은 기종마다 그림이 달라 그대로
+BTN_JOSA = [('을(를)', '를'), ('을', '를'), ('은', '는'), ('이', '가'), ('과', '와'), ('으로', '로'), ('이나', '나'), ('이라', '라')]
+
+
+def button_josa(t):
+    for a, b in BTN_JOSA:
+        t = re.sub(r'(<[abxy]button>)' + re.escape(a) + r'(?![가-힣])' if a in ('을', '은', '이', '과') else r'(<[abxy]button>)' + re.escape(a), r'\1' + b, t)
+    return t
+
+
 def main():
     sys.stdout.reconfigure(encoding='utf-8')
     tr = check_tr.load(sys.argv[1] if len(sys.argv) > 1 and not sys.argv[1].startswith('--') else os.path.join(ROOT, 'my files', '번역'))
@@ -190,6 +201,7 @@ def main():
         if i in tone:
             k2 = tone[i]; hits['(말투 손질)'] += 1
         k3 = spell(k2)                     # 표기 통일(data/spelling.tsv) — 맨 마지막
+        k3 = button_josa(k3)               # 12-21 단추 토큰 뒤 조사
         if k3 != k2:
             hits['(표기 통일)'] += 1; k2 = k3
         if k2 != k:
